@@ -14,7 +14,7 @@ The [IPC-2221A Standard calculates minimum annular ring size as](http://www.ohwr
 ```
 (Hole Size)+(Min Ring Border)*2+(Tolerance)
 ```
-which for 0.3mm a drill hole would be:
+For a 0.3mm drill hole, this would be:
 ```
 0.3 + 0.05*2 + 0.2 = 0.6mm
 ```
