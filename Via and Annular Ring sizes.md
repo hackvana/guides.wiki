@@ -1,6 +1,6 @@
 # Drill Sizes
 
-* The drill size shown in the PCB editing software, and in any gerbers, is the finished hole size (ie a 0.3mm "drill hole" will create 0.3mm hole).
+* The drill size shown in the PCB editing software, and in any gerbers, is the finished hole size (ie a 0.3mm "drill hole" means attempt to create a 0.3mm diameter hole).
 
 * Minimum drill size is 0.3mm standard, 0.25mm or 0.2mm cost extra. (as per [the official guide](http://hackvana.com/guide)).
 
