@@ -10,9 +10,14 @@ The annular ring is the ring of copper around a drilled hole, making a "via" or 
 
 * 0.6mm is a sensible minimum annular ring size, when using a 0.3mm drill.
 
-* The [IPC-2221A Standard calculates minimum annular ring size as](http://www.ohwr.org/issues/346) as
-  `(Hole Size)+(Min Ring Border)*2+(Tolerance)` which in this case would be
-  `0.3 + 0.05*2 + 0.2 = 0.6mm`.
+The [IPC-2221A Standard calculates minimum annular ring size as](http://www.ohwr.org/issues/346) as:
+```
+(Hole Size)+(Min Ring Border)*2+(Tolerance)
+```
+which for 0.3mm a drill hole would be:
+```
+0.3 + 0.05*2 + 0.2 = 0.6mm
+```
 
 # Open vs Tented vias 
 
