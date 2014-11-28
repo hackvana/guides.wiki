@@ -6,7 +6,7 @@
 
 # Annular Ring
 
-The annular ring is the ring of copper around a drilled hole, making a "via" or a through-hole pad. For vias this is often referred to as the "via size"
+The annular ring is the ring of copper around a drilled hole, making a "via" or a through-hole pad. For vias this is often referred to as the "via size" or sometimes the "outer diameter"
 
 * 0.6mm is a sensible minimum annular ring size, when using a 0.3mm drill.
 
