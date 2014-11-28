@@ -12,7 +12,7 @@ The annular ring is the ring of copper around a drilled hole, making a "via" or 
 
 The [IPC-2221A Standard calculates minimum annular ring size as](http://www.ohwr.org/issues/346) as:
 ```
-(Hole Size)+(Min Ring Border)*2+(Tolerance)
+(Hole Size) + (Min Ring Border)*2 + (Tolerance)
 ```
 For a 0.3mm drill hole, this would be:
 ```
