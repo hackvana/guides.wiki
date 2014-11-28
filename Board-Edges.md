@@ -1,6 +1,6 @@
 # Routed Edges
 
-* The gerber board edge layer is a set of lines that specify the outside edge of the PCB. The width of the line in the gerber is not improtant, the centre of the line becomes the outside edge of the PCB.
+* The gerber board edge layer is a set of lines that specify the outside edge of the PCB. The width of the line in the gerber is not important, the centre of the line becomes the outside edge of the PCB.
 
 * The router bit that cuts the edges of the board is 0.8mm wide, so this is the standard minimum width for any slots or detailed facets of routed edges.
 
