@@ -12,14 +12,14 @@ When assessing your order, the stencil factory follows these steps:
 
 1. They check your input files for readability.
 1. They apply heuristics to match your aperture data to known component sizes.
-1. Then they calculate the optimum paste volume and shape for each pad:
+1. They calculate the optimum paste volume and shape for each pad:
     1. To prevent solder bridges, aperture size may be reduced.
     1. To get good joints, aperture size may be increased.
     1. To help with paste release, the shape of the apertures can be modified a little.  For example, the ends of rectangular apertures for IC pads are rounded.
 
     If you haven't specified a stencil thickness when you order, the factory will choose the optimum thickness and adjust apertures to be the optimimum shape and size.  If you've specified the thickness, only the shape and size is altered.
 
-1. The stencil factory also segments large pads.
+1. The stencil factory also [segments](http://www.planetanalog.com/document.asp?doc_id=527554) and reduces the paste area of large pads.
 1. A PDF and gerber file of these modifications is generated for review.  We check this file against your original to make sure the stencil factory's version isn't a regression on your version, for example, missing apertures or missing border.
 1. The stencil factory cuts the stencil with a laser-powered stencil cutter.
 1. [Electropolishing](http://en.wikipedia.org/wiki/Electropolishing) is done (if your stencil requires it).
@@ -29,6 +29,16 @@ When assessing your order, the stencil factory follows these steps:
 # Electropolishing
 
 Surface tension makes solder paste stick to things.  It sticks to the sidewalls of the aperture, and it sticks to the pads on the PCB.  When the stencil is lifted, the paste should stay on the pad.  If the sidewalls of the aperture are too rough, the paste will stay in the stencil.  As an extra process (+USD15) during stencil production, electropolishing smooths the sidewalls of the aperture, which helps with paste release.  As apertures get smaller, the ratio of sidewall area to pad area increases, so electropolishing is recommended for designs with ICs of 0.5mm pitch (and finer) and 0402 passives (and smaller).
+
+# Sizing your apertures
+
+Solder paste apertures should in general be a little smaller than the pads, otherwise you're going to end up with too much paste, which will potentially lead to bridges.  If your solder paste apertures are the same size as the pads, it's usually an indication that you haven't yet sized these apertures properly: they're still the default (and usually, not desirable) size.
+
+The definitive reference for sizing of solder paste stencil apertures is IPC-7525B.  If you don't have this standard, there are plenty of good articles on the net.  For example, as a very rough guide to sizing for chip pins, see page 8 of this [SMTA article](http://www.smta.org/chapters/files/carolinas_chapter_smta_feb11a.pdf).
+
+In general, passives have larger pads than IC pins and will need a smaller aperture to pad ratio.
+
+The best reference is the datasheet for each individual component, which should show the recommended land shape and size for that component, for a range of stencil thicknesses.
 
 # Stencil8
 
