@@ -9,7 +9,7 @@ Bridges between 0.025mm (1mil) and 0.1mm (4mil) wide may break during fabricatio
 
 # Solder Mask Registration
 
-Specifically, how well the solder mask layer align onto the copper layer? Apparently typical is ~0.05mm (2mil).
+Specifically, how well does the solder mask layer align onto the copper layer? Apparently typical is ~0.05mm (2mil).
 
 This infers that if you grow the solder mask openings 0.05mm past each pad, the entire pad will always be exposed through the solder mask.
 
