@@ -1,6 +1,6 @@
 # Solder paste stencils 
 
-Originally, radios and other electronic equipment were all hand-soldered.  With the rise of PCBs using through-hole components, assembly was done with wave soldering.  Now with most commercial designs using surface mount components, soldering is done in reflow ovens.  Solder paste is placed on component pads using a solder paste stencil, then components are put into place, followed by reflow.
+Originally, radios and other electronic equipment were all hand-soldered.  With the rise of PCBs using through-hole components, assembly was done with wave soldering.  Now with most commercial designs using surface mount components, soldering is done in reflow ovens.  Solder paste (a mix of microscopic solder balls and liquid flux) is placed on component pads using a solder paste stencil, then components are put into place, followed by reflow.  During reflow the solder balls meld and form a strong bond between component and pad.
 
 Solder paste stencils have holes in them called apertures.  Solder paste stencils can be made of several different materials, and in several different ways.
 
