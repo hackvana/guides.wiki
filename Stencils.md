@@ -1,0 +1,35 @@
+# Solder paste stencils 
+
+Originally, radios and other electronic equipment were all hand-soldered.  With the rise of PCBs using through-hole components, assembly was done with wave soldering.  Now with most commercial designs using surface mount components, soldering is done in reflow ovens.  Solder paste is placed on component pads using a solder paste stencil, then components are put into place, followed by reflow.
+
+Solder paste stencils have holes in them called apertures.  Solder paste stencils can be made of several different materials, and in several different ways.
+
+The solder paste stencils provided by Hackvana are made of stainless steel, and the apertures are cut by laser.  Stencils are offered in thicknesses of 0.15mm, 0.12mm and 0.10mm. 
+
+Aperture data is usually stored in a file ending with GTP (Gerber Top Paste) for the top side of the board, or GBP (Gerber Bottom Paste) for the bottom side of the board.  The file may also contain other information, such as a stencil border, and the location of holes for tooling pins, if needed.  The other information might also be in separate files.
+
+When assessing your order, the stencil factory follows these steps:
+
+1. They check your input files for readability.
+1. They apply heuristics to match your aperture data to known component sizes.
+1. Then they calculate the optimum paste volume and shape for each pad:
+    1. To prevent solder bridges, aperture size may be reduced.
+    1. To get good joints, aperture size may be increased.
+    1. To help with paste release, the shape of the apertures can be modified a little.  For example, the ends of rectangular apertures for IC pads are rounded.
+
+    If you haven't specified a stencil thickness when you order, the factory will choose the optimum thickness and adjust apertures to be the optimimum shape and size.  If you've specified the thickness, only the shape and size is altered.
+
+1. The stencil factory also segments large pads.
+1. A PDF and gerber file of these modifications is generated for review.  We check this file against your original to make sure the stencil factory's version isn't a regression on your version, for example, missing apertures or missing border.
+1. The stencil factory cuts the stencil with a laser-powered stencil cutter.
+1. [Electropolishing](http://en.wikipedia.org/wiki/Electropolishing) is done (if your stencil requires it).
+1. Identifying text may be etched onto the stencil.
+1. Your stencil is shipped out.
+
+# Electropolishing
+
+Surface tension makes solder paste stick to things.  It sticks to the sidewalls of the aperture, and it sticks to the pads on the PCB.  When the stencil is lifted, the paste should stay on the pad.  If the sidewalls of the aperture are too rough, the paste will stay in the stencil.  As an extra process (+USD15) during stencil production, electropolishing smooths the sidewalls of the aperture, which helps with paste release.  As apertures get smaller, the ratio of sidewall area to pad area increases, so electropolishing is recommended for designs with ICs of 0.5mm pitch (and finer) and 0402 passives (and smaller).
+
+# Stencil8
+
+TODO
