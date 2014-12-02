@@ -12,5 +12,5 @@ Note that you can choose a lower expansion value than 0.05mm - for example if yo
 
 In pcbnew under Dimensions -> Pad Mask Clearance:
 
-Solder mask clearance - 0.05 millimeters (*this is the expansion value*)
-Solder mask min width - 0.1 millimeters
+* Solder mask clearance - 0.05 millimeters (*this is the expansion value*)
+* Solder mask min width - 0.1 millimeters
