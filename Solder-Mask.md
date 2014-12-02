@@ -4,7 +4,7 @@ The [official guide](http://hackvana.com/guide) says minimum solder mask line wi
 
 Solder mask bridges less than 0.025mm (1mil) wide are discarded outright by the fab.
 
-Bridges between 0.025mm (1mil) and 0.1mm (4mil) may break during fabrication:
+Bridges between 0.025mm (1mil) and 0.1mm (4mil) wide may break during fabrication, like this:
 ![Broken bridges](http://i.imgur.com/n4z5PCP.jpg)
 
 # Solder Mask Registration
