@@ -43,3 +43,15 @@ The best reference is the datasheet for each individual component, which should 
 # Stencil8
 
 TODO
+
+# Cleaning your stencil
+
+After use, there'll be solder paste on the surface of the stencil, and in the apertures.  How to clean it?
+
+We suggest using IPA (isopropyl alcohol). 
+
+Place a paper towel under the stencil, then use a toothbrush dipped in IPA to loosen the paste.  The IPA and paste will be absorbed by the paper towel.
+
+After all the paste is gone, you can polish the stencil with a lint-free spectacles cleaning cloth.
+
+If you are concerned about fibres from the paper towel, you might use something like Kimwipes, or a non-woven absorbent towel.
