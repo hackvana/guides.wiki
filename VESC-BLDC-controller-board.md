@@ -13,7 +13,9 @@ This board can be done with 1oz copper, or for increased current handling capaci
 
 Obviously it makes sense to get 10 instead of 5.  You can share them with your friends.
 
-Shipping with HK Post is included, but if you'd like HK Post, please add USD4 for registered HK Post.
+Board manufacture takes about 7 days from when you pay to when they ship.
+
+Shipping with HK Post is included (1 week to Europe, 2 weeks to USA/Canada/Australia), but if you'd like HK Post, registration is USD4.
 
 I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-something depending on country.
 
