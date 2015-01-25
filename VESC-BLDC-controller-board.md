@@ -17,7 +17,7 @@ Shipping with HK Post is included, but if you'd like HK Post, please add USD4 fo
 
 I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-something depending on country.
 
-Payment is by Paypal (+5%) or for Australians, direct transfer to me of AUD.
+Payment is by Paypal (+5%), or for Australians, direct transfer to me of AUD.
 
 Here's my guide to getting PCBs:
 
@@ -27,15 +27,15 @@ If you're saying "I don't want to read all that, just send me boards!", here's w
 
   1. Go to http://www.hackvana.com/ and register yourself.
   1. Choose a nickname for yourself.
-  1. Send me an email with:
-     # the nickname you'd like,
-     # how many boards you're after (soldermask is green, contact me if you'd like to vary this),
-     # whether you want 1oz or 2oz copper,
-     # what shipping method you'd like
+  1. Send me an email (subject: "VESC board for $nickname", where $nickname is your nickname) with:
+     * The nickname you'd like;
+     * How many boards you're after (multiple of 5. Soldermask is green, contact me if you'd like to vary this);
+     * Whether you want 1oz or 2oz copper; and
+     * What shipping method you'd like
 
-I will make you the latest version that Benjamin recommends, which right now is VESC_v4.7.
+I will make you the latest version that Benjamin recommends, which right now is #VESC_v4.7#.
 
-If you have any questions, you can contact me online, and also talk with other Hackvana customers, who are very happy to help you, and can answer most questions when I'm not there.
+If you have any questions, or you want something outside of this, you can contact me online, and also talk with other Hackvana customers, who are very happy to help you, and can answer most questions when I'm not there.
 
   http://www.hackvana.com/chat
 
