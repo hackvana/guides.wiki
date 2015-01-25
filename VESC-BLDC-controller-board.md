@@ -17,7 +17,7 @@ Shipping with HK Post is included, but if you'd like HK Post, please add USD4 fo
 
 I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-something depending on country.
 
-Payment is by Paypal (+5%), or for Australians, direct transfer to me of AUD.
+Payment is by Paypal (+5%), or for Australians, direct transfer to me in AUD.
 
 Here's my guide to getting PCBs:
 
