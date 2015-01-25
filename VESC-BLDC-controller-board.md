@@ -1,0 +1,46 @@
+This page has all you need to know about ordering the VESC speed controller board, by Benjamin Vedder, from Hackvana.
+
+  http://vedder.se/2015/01/vesc-open-source-esc/
+
+I've been supplying boards to Benjamin for nearly two years, and VESC boards for a year.
+
+This board can be done with 1oz copper, or for increased current handling capacity, 2oz copper.  
+
+|           | 1oz copper  | 2oz copper |
+| ----------| ----------- | ---------- |
+| 5 boards  | USD70       | USD99      |
+| 10 boards | USD71       | USD100     |
+
+Obviously it makes sense to get 10 instead of 5.  You can share them with your friends.
+
+Shipping with HK Post is included, but if you'd like HK Post, please add USD4 for registered HK Post.
+
+I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-something depending on country.
+
+Payment is by Paypal (+5%) or for Australians, direct transfer to me of AUD.
+
+Here's my guide to getting PCBs:
+
+  http://www.hackvana.com/guide
+
+If you're saying "I don't want to read all that, just send me boards!", here's what to do:
+
+  1. Go to http://www.hackvana.com/ and register yourself.
+  1. Choose a nickname for yourself.
+  1. Send me an email with:
+     # the nickname you'd like,
+     # how many boards you're after (soldermask is green, contact me if you'd like to vary this),
+     # whether you want 1oz or 2oz copper,
+     # what shipping method you'd like
+
+I will make you the latest version that Benjamin recommends, which right now is VESC_v4.7.
+
+If you have any questions, you can contact me online, and also talk with other Hackvana customers, who are very happy to help you, and can answer most questions when I'm not there.
+
+  http://www.hackvana.com/chat
+
+For those of you who know about IRC, it's the #hackvana channel on Freenode.
+
+Hope you have heaps of fun with your speed controllers!
+
+Mitch.
