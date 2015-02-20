@@ -29,9 +29,9 @@ If you're saying "I don't want to read all that, just send me boards!", here's w
 
   1. Go to http://www.hackvana.com/ and register yourself.
   1. Choose a nickname for yourself.
-  1. Send me an email (subject: "VESC board for $nickname", where $nickname is your nickname) with:
+  1. Send me an email to (orders@hackvana.com) with a subject of "VESC board for *nickname*", where *nickname* is your nickname).  In the email tell me:
      * The nickname you'd like;
-     * How many boards you're after (multiple of 5. Soldermask is green, contact me if you'd like to vary this);
+     * How many boards you're after (multiple of 5. Soldermask is green, contact me if you'd like to vary this for an additional fee);
      * Whether you want 1oz or 2oz copper; and
      * What shipping method you'd like
 
