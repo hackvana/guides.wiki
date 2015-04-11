@@ -11,7 +11,7 @@ This board can be done with 1oz copper, or for increased current handling capaci
 | 5 boards  | USD70       | USD99      |
 | 10 boards | USD71       | USD100     |
 
-Obviously it makes sense to get 10 instead of 5.  You can share them with your friends.
+Obviously it makes sense to get 10 instead of 5.  You can share them with your friends.  
 
 Board manufacture takes about 7 days from when you pay to when they ship.
 
@@ -19,7 +19,9 @@ Shipping with HK Post is included (1 week to Europe, 2 weeks to USA/Canada/Austr
 
 I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-something depending on country.
 
-Payment is by Paypal (+5%), or for Australians, direct transfer to me in AUD.  (**If paying by Paypal, do NOT include the word VESC in your payment comment, as for unknown reasons, your payment will be blocked**).
+Payment is by Paypal (+5%), or for Australians, direct transfer to me in AUD.  
+
+**If paying by Paypal, do NOT include the word VESC in your payment comment. If Paypal sees "VESC" in your payment comment, they will suspend your payment for several days.  For payment comment, just put the 5-digit order code from the invoice.**
 
 Here's my guide to getting PCBs:
 
