@@ -2,6 +2,8 @@ This page has all you need to know about ordering the VESC speed controller boar
 
   http://vedder.se/2015/01/vesc-open-source-esc/
 
+![Some VESC boards (image: Erwin)](http://www.hackvana.com/media/True/FullSizeRender-20.jpg)
+
 I've been supplying boards to Benjamin for nearly two years, and VESC boards for a year.
 
 This board can be done with 1oz copper, or for increased current handling capacity, 2oz copper.  
