@@ -11,7 +11,7 @@ This board can be done with 1oz copper, or for increased current handling capaci
 |           | 1oz copper  | 2oz copper |
 | ----------| ----------- | ---------- |
 | 5 boards  | USD70       | USD99      |
-| 10 boards | USD71       | USD100     |
+| 10 boards | USD72       | USD100     |
 
 Obviously it makes sense to get 10 instead of 5.  You can share them with your friends.  
 
