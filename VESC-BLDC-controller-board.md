@@ -1,4 +1,4 @@
-This page has all you need to know about ordering the VESC speed controller board, by Benjamin Vedder, from Hackvana.
+This page has all you need to know about ordering PCBs from Hackvana, for Benjamin Vedder's VESC speed controller.
 
   http://vedder.se/2015/01/vesc-open-source-esc/
 
@@ -43,7 +43,7 @@ If you're saying "I don't want to read all that, just send me boards!", here's w
      * Whether you want 1oz or 2oz copper (believe me, you want 1oz); and
      * What shipping method you'd like
 
-I will make you the latest version that Benjamin recommends, which right now is **VESC_v4.81**.
+I will make you the latest version that Benjamin recommends, which right now is **VESC_v4.10**.
 
 If you have any questions, or you want something outside of this, you can contact me online, and also talk with other Hackvana customers, who are very happy to help you, and can answer most questions when I'm not there.
 
