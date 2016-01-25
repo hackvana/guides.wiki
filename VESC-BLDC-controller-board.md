@@ -25,9 +25,15 @@ Shipping with HK Post is included (1 week to Europe, 2 weeks to USA/Canada/Austr
 
 I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-something depending on country.
 
-Payment is by Paypal (+5%), or for Australians, direct transfer to me in AUD.  
+I offer three payment methods:
+
+ * Paypal (+5% for USD, +2.5% for AUD),
+ * TransferWise (http://www.transferwise.com/, no surcharge.  Most useful in UK/EU),
+ * For Australians, direct transfer to me in AUD (no surcharge).
 
 **If paying by Paypal, do NOT include the word VESC in your payment comment. If Paypal sees "VESC" in your payment comment, they will suspend your payment for several days.  For payment comment, just put the 5-digit order code from the invoice.**
+
+If paying by TransferWise, please choose the option that gives me an exact amount in AUD.  You'll be charged 3% more to cover exchange rate changes, but most of that will be refunded to you after the transaction's done.
 
 Here's my guide to getting PCBs:
 
