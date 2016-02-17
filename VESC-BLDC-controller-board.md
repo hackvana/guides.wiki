@@ -30,7 +30,7 @@ I also ship by China DHL, HK DHL and EMS.  Shipping is usually about USD thirty-
 I offer three payment methods:
 
  * Paypal (+5% for USD, +2.5% for AUD),
- * TransferWise in AUD (http://www.transferwise.com/, no surcharge.  Most useful in UK/EU),
+ * TransferWise in AUD (http://www.transferwise.com/, no surcharge.  Most useful if you're in UK/EU),
  * For Australians, direct transfer to me in AUD (no surcharge).
 
 **If paying by Paypal, do NOT include the word VESC in your payment comment. If Paypal sees "VESC" in your payment comment, they will suspend your payment for several days.  For payment comment, just put the 5-digit order code from the invoice.**
@@ -47,7 +47,7 @@ If you're saying "I don't want to read all that, just send me boards!", here's w
 
   1. Go to http://www.hackvana.com/ and register yourself.
   1. Choose a nickname for yourself.
-  1. Send USD20 by Paypal to (mjd-paypal@afork.com), or AUD30 by Transferwise to (transferwise@hackvana.com)
+  1. Send USD20 deposit by Paypal to (mjd-paypal@afork.com), or AUD30 by Transferwise to (transferwise@hackvana.com)
   1. Send me an email to (orders@hackvana.com) with a subject of "VESC board for *nickname*", where *nickname* is your nickname).  In the email tell me:
      * The nickname you'd like;
      * How many boards you're after (multiple of 5. Soldermask is green, contact me if you'd like to vary this for an additional fee);
