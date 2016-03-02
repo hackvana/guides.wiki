@@ -6,7 +6,7 @@ You can read about TransferWise here:
 
   http://www.transferwise.com/
 
-If you ask me to bill you using TransferWise, the amount on your invoice will be in AUD (Australian Dollars).  You can then use TransferWise to pay me.
+If you ask me to bill you using TransferWise, the amount on your invoice will be in AUD (Australian Dollars).  You can then use TransferWise to pay me that amount.
 
 For many currencies (including EUR and GBP), TransferWise has an option to send a specific amount.  Please use that option.  3% is added to the transaction to cover exchange rate movement.  Whatever isn't used when I accept the payment is returned to you.  You may even come out ahead.
 
