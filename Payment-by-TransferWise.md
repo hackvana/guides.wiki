@@ -12,7 +12,7 @@ For many currencies (including EUR and GBP), TransferWise has an option to send 
 
   https://transferwise.com/help/article/1652630/creating-a-transfer/specific-amount-payment
 
-![Click the lock symbol!](http://i.imgur.com/121aXsj.gifv)
+![Click the lock symbol!](http://imgur.com/download/121aXsj)
 
 Why you might not want to use TransferWise:
 
