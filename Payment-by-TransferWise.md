@@ -12,6 +12,8 @@ For many currencies (including EUR and GBP), TransferWise has an option to send 
 
   https://transferwise.com/help/article/1652630/creating-a-transfer/specific-amount-payment
 
+![Click the lock symbol!](http://i.imgur.com/121aXsj.gifv)
+
 Why you might not want to use TransferWise:
 
  * If you're in the USA, then your bank will charge you about USD30 to send money to TransferWise.  World leaders in financial services eh?  Paypal's probably still your best option.
