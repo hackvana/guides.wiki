@@ -6,6 +6,8 @@ This page has all you need to know about ordering PCBs from Hackvana, for Benjam
 
 ![Some VESC boards (image: Erwin)](http://www.hackvana.com/media/True/FullSizeRender-20.jpg)
 
+What I'm selling is _just_ the boards, as shown.  I don't supply the components.  You will need good soldering skills to assemble this board.
+
 I've been supplying boards to Benjamin for two years, and VESC boards for a year.  Copper thickness: 1-½-½-1oz.
 
 |           | 1oz copper  |
